@@ -7,6 +7,7 @@
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png" width="50px" />
     <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="50px" />
 </p>
+
 ## About Me
 - **Profession:** Mobile App Engineer  
 - **Expertise:** Android, Flutter, Kotlin Multiplatform (KMP)  
